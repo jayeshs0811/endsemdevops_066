@@ -1,0 +1,2 @@
+# No additional dependencies needed for static HTML
+# Using Python's built-in HTTP server
